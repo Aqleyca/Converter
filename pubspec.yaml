@@ -1,0 +1,33 @@
+name: currency_converter
+description: A professional currency converter app
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  json_annotation: ^4.8.1
+  flutter_spinkit: ^5.2.0
+  intl: ^0.19.0
+  
+    # Onboarding & Animations
+  smooth_page_indicator: ^1.1.0
+  lottie: ^3.0.0
+  animated_text_kit: ^4.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
